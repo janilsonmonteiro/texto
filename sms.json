@@ -1,12 +1,32 @@
 [
     {
-        "titulo":"Criação",
-        "msg":"Esse aplicativo foi criado para satisfazer a sua vontade",
-        "autor":"Janilson"
+        "titulo": "Bem-vindo",
+        "msg": "Bem-vindo ao Nhaterra Transport. Estamos felizes por ter você connosco.",
+        "autor": "Janilson",
+        "data": "2026-08-05"
     },
     {
-        "titulo":"A jornada",
-        "msg":"Esse aplicativo foi criado para satisfazer a sua vontade",
-        "autor":"Janilson"
+        "titulo": "Novo serviço",
+        "msg": "Agora pode solicitar o seu transporte de forma rápida e simples através da nossa aplicação.",
+        "autor": "Nhaterra Transport",
+        "data": "2026-08-06"
+    },
+    {
+        "titulo": "Atualização",
+        "msg": "Fizemos algumas melhorias na aplicação para tornar a sua experiência ainda melhor.",
+        "autor": "Janilson",
+        "data": "2026-08-07"
+    },
+    {
+        "titulo": "Atenção",
+        "msg": "Antes de solicitar uma viagem, confirme se o ponto de referência e o destino estão corretos.",
+        "autor": "Nhaterra Transport",
+        "data": "2026-08-08"
+    },
+    {
+        "titulo": "Obrigado",
+        "msg": "Obrigado por escolher o Nhaterra Transport. A sua confiança é muito importante para nós.",
+        "autor": "Janilson",
+        "data": "2026-08-09"
     }
 ]
